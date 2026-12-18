@@ -1,0 +1,11 @@
+﻿chromadb==1.5.9
+fastapi==0.168.3
+openai==3.67.0
+pymupdf==2.2
+python-dotenv==1.2.4
+python-multipart==0.0.36
+requests==2.34.2
+sentence-transformers==6.3.0
+streamlit==1.68.0
+uvicorn==0.56.0
+wordfreq==3.1.1

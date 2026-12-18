@@ -1,0 +1,36 @@
+# API 密钥与环境变量
+.env
+.env.*
+!.env.example
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 向量数据库
+chroma_db/
+
+# 本地论文文件
+data/*
+!data/.gitkeep
+
+# 本地依赖备份
+requirements-full.txt
+
+# 编辑器配置
+.vscode/
+.cursor/
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
