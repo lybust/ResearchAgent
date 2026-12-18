@@ -433,3 +433,27 @@ streamlit run [frontend.py](http://frontend.py)
 Tool Calling、Agent 决策机制以及前后端工程化开发，
 
 构建具有实际使用价值的科研辅助系统。
+
+## 项目运行展示（Demo）
+
+### 1. 系统主界面
+
+支持 PDF 论文上传、知识库管理、Agent 参数配置与科研问答。
+
+![系统主界面](assets/overview.png)
+
+### 2. 多论文综合分析
+
+Agent 根据用户提出的科研问题，自主调用检索与章节阅读工具，
+
+整合多篇论文的相关证据，生成结构化分析报告。
+
+![多论文综合分析](assets/analysis.png)
+
+### 3. Agent 执行统计与证据溯源
+
+展示 Agent 执行统计及论文证据来源，帮助用户核查回答依据，
+
+提高科研分析的透明度与可追溯性。
+
+![执行统计与证据溯源](assets/evidence.png)
